@@ -1,5 +1,5 @@
 #!/bin/bash
-# Recreate figures 1-3 of the post from the saved model results in results/. Writes PNG and CSV files into results/.
+# Recreate figures 1-3 of the post from the results of its model runs in results/. Writes PNG and CSV files into results/.
 # Figure 2 reads the CSV that figure 1 writes, so the order matters.
 set -euo pipefail
 cd "$(dirname "$0")"

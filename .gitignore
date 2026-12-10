@@ -1,6 +1,11 @@
+# downloaded and processed data (rebuilt by reproduce.sh); the held-out list is part of the repo
+data/*
+!data/heldout_chembl.csv
+# a new run
+rerun/
 # written by make_figures.sh
 results/fig*.png
 results/fig*.csv
-.venv/
 __pycache__/
+.venv/
 .DS_Store
